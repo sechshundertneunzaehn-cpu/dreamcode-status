@@ -1,16 +1,16 @@
 {
-  "stand": "2026-12-01T09:10:01Z",
-  "stand_lesbar": "01.12.2026 09:10",
+  "stand": "2026-12-01T09:15:02Z",
+  "stand_lesbar": "01.12.2026 09:15",
   "veraltet_ab_minuten": 15,
-  "gesamt": "beeintraechtigt",
-  "text": "Vereinzelt Serverfehler.",
+  "gesamt": "ok",
+  "text": "Alle Dienste laufen.",
   "dienste": {
     "api": { "zustand": "ok", "httpcode": "200", "antwort_ms": 1 },
     "app_version": 1325,
-    "anfragen_5min": 186,
-    "serverfehler_5min": 1,
+    "anfragen_5min": 212,
+    "serverfehler_5min": 0,
     "p95_ms": 3,
-    "sonde_letzter_lauf": "2026-12-01_09:05:01",
+    "sonde_letzter_lauf": "2026-12-01_09:10:02",
     "sicherung_alter_stunden": 5,
     "ratelimit_modus": "enforce",
     "funktionsschalter": "alles an"

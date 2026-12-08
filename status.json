@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-08T15:55:01Z",
-  "stand_lesbar": "08.12.2026 15:55",
+  "stand": "2026-12-08T16:00:02Z",
+  "stand_lesbar": "08.12.2026 16:00",
   "veraltet_ab_minuten": 15,
   "gesamt": "ok",
   "text": "Alle Dienste laufen.",
   "dienste": {
     "api": { "zustand": "ok", "httpcode": "200", "antwort_ms": 1 },
     "app_version": 1325,
-    "anfragen_5min": 20,
+    "anfragen_5min": 38,
     "serverfehler_5min": 0,
     "p95_ms": 0,
-    "sonde_letzter_lauf": "2026-12-08_15:50:09",
-    "sicherung_alter_stunden": 11,
+    "sonde_letzter_lauf": "2026-12-08_15:55:03",
+    "sicherung_alter_stunden": 12,
     "ratelimit_modus": "enforce",
     "funktionsschalter": "alles an"
   }
